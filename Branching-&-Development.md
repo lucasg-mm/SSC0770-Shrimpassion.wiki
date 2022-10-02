@@ -4,7 +4,7 @@ Sujestão de como deve ser feito o processo de desenvolvimento
 ## 0-Importantes:
 Tente manter seu repositorio local sempre atualizado
 * Para isso:
-                `$ git pull origin <branch-alvo>`
+                ``$ git pull origin <branch-alvo>``
 
 (não passe o argumento de branch caso queira atualizar todas)
 Sempre lembre de mandar suas mudanças para o repositorio remoto
