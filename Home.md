@@ -8,6 +8,11 @@ Welcome to the SSC0770-Shrimpassion wiki!
 
 2. Ata
 
-1. [23/09/2002](https://docs.google.com/document/d/1xcsnEww26_burAx4D0IQew6hWAfst5oBbDIlXgRX-uA/edit?usp=sharing)
+1. [23/09/2022](https://docs.google.com/document/d/1xcsnEww26_burAx4D0IQew6hWAfst5oBbDIlXgRX-uA/edit?usp=sharing)
+## Flows:
+[[Branching & Development]]
+
+## Recomendations: 
+Unity editor version: 2021.3.10.f1
 
 
