@@ -16,6 +16,9 @@ Unity editor version: 2021.3.10.f1
 
 ## Entregas:
 One Sheet e Ten Pager: 16 set 2022, até 23:59 -- Done
+
 Apresentação do Pitch + Protótipo: 21 out 2022, até 23:59
+
 Entrega do jogo: 25 nov 2022, até 00:00
+
 Post Mortem: 16 dez 2022, até 00:00
